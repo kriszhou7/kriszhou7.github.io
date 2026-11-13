@@ -1,10 +1,11 @@
 [
   {
-    "title": "CodeGraph Copilot — Developer Infrastructure & Service Dependency Intelligence",
+    "title": "ResusTrack — Ambulance Audio Event Processing Service",
     "highlights": [
-      "Built a Java/Python developer platform combining AST-based static analysis, graph traversal, and PostgreSQL dependency modeling to detect risky service changes, missing instrumentation, unused APIs, and validation-rule violations.",
-      "Designed PostgreSQL schemas for files, symbols, call edges, dependency paths, build records, validation rules, and issue fingerprints, enabling structured service-impact and failure analysis.",
-      "Integrated AI-assisted diagnostics over deterministic analysis to generate root-cause summaries, dependency-impact explanations, test suggestions, and CI/CD debugging guidance."
+      "Built 4 FastAPI REST endpoints for audio submission, job tracking, event retrieval, and annotation updates, storing audio files in AWS S3 and persisting recording metadata, job states, and reviewed annotations in PostgreSQL.",
+      "Implemented Celery workers with Redis as the message broker for asynchronous audio processing, with automatic retries and persistent job-status tracking; processed 36 recordings (5.8 audio hours) into 1,460 timestamped events.",
+      "Integrated backend APIs with a Streamlit review client for playback, annotation correction, and CSV export, reducing median review time by 36% (24.5 → 15.8 min) across 12 benchmark recordings.",
+      "Containerized API, worker, Redis, and PostgreSQL with Docker Compose; automated integration tests."
     ]
   }
 ]
