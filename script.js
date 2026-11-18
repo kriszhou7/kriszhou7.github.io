@@ -14,7 +14,7 @@ themeToggle.addEventListener("click", () => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Render projects from projects.json
-fetch("projects.json?v=20261113-1")
+fetch("projects.json?v=20261117-1")
   .then((res) => res.json())
   .then((projects) => renderProjects(projects))
   .catch(() => {

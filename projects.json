@@ -2,10 +2,12 @@
   {
     "title": "ResusTrack — Ambulance Audio Event Processing Service",
     "highlights": [
-      "Built 4 FastAPI REST endpoints for audio submission, job tracking, event retrieval, and annotation updates, storing audio files in AWS S3 and persisting recording metadata, job states, and reviewed annotations in PostgreSQL.",
-      "Implemented Celery workers with Redis as the message broker for asynchronous audio processing, with automatic retries and persistent job-status tracking; processed 36 recordings (5.8 audio hours) into 1,460 timestamped events.",
-      "Integrated backend APIs with a Streamlit review client for playback, annotation correction, and CSV export, reducing median review time by 36% (24.5 → 15.8 min) across 12 benchmark recordings.",
-      "Containerized API, worker, Redis, and PostgreSQL with Docker Compose; automated integration tests."
-    ]
+      "Designed a FastAPI service with 4 REST endpoints for audio uploads, processing status, event retrieval, and annotations, using Amazon S3 for object storage and PostgreSQL for metadata.",
+      "Built an asynchronous Celery/Redis processing pipeline with persistent job states and automatic retries, processing 36 recordings (5.8 hours) into 1,460 timestamped events without blocking API requests.",
+      "Integrated backend APIs with a Streamlit review interface for audio playback, annotation corrections, and CSV export, reducing median review time by 36% (24.5 → 15.8 min) across 12 benchmark recordings."
+    ],
+    "links": {
+      "github": "https://github.com/WithBamboo/Sound-event-detection-in-ambulance-audio"
+    }
   }
 ]
