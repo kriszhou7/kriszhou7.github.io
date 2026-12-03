@@ -9,5 +9,19 @@
     "links": {
       "github": "https://github.com/WithBamboo/Sound-event-detection-in-ambulance-audio"
     }
+  },
+  {
+    "title": "CISC Legal Clinic Scheduling Portal 2.0",
+    "subtitle": "UW Capstone Project",
+    "period": "Oct. 2026 – Jun. 2027",
+    "highlights": [
+      "Mapped workflows across 4 user roles through biweekly stakeholder sessions, translating scheduling constraints, volunteer onboarding, and access restrictions into technical specifications, business rules, and acceptance criteria.",
+      "Re-architected the legacy scheduling system and NoSQL data model, decoupling clinic events, volunteer availability, time slots, and appointments; enabled multi-date scheduling and increased appointment capacity by 233%+ (9 to 30+).",
+      "Engineered serverless backend services with Node.js and Firebase Cloud Functions, implementing atomic transactions to prevent double-booking, automating account provisioning and notifications, reducing onboarding time by 80%.",
+      "Implemented role- and resource-level authorization and automated document retention; executed 50+ integration and security tests using Firebase Emulator Suite, delivering a release with zero unresolved high-severity access defects."
+    ],
+    "links": {
+      "github": "https://github.com/KristenGus42/CISC-portal/tree/main"
+    }
   }
 ]

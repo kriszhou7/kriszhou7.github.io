@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kris Zhou — Software Engineer</title>
-<meta name="description" content="Kris (Qi) Zhou — Software Engineer. M.S. in Information Management (Specialization in Data Science &amp; AI) at University of Washington. Java, Python, Spring Boot, FastAPI, and PostgreSQL.">
+<title>Qi Zhou — Software Engineer</title>
+<meta name="description" content="Qi Zhou — Software Engineer. M.S. in Information Management (Specialization in Data Science &amp; AI) at University of Washington. Java, Python, Spring Boot, FastAPI, and PostgreSQL.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
-<link rel="stylesheet" href="style.css?v=20261113-1">
+<link rel="stylesheet" href="style.css?v=20261203-1">
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
-    <div class="nav-logo">kris<span class="dot">.</span>zhou</div>
+    <div class="nav-logo">qi<span class="dot">.</span>zhou</div>
     <div class="nav-links">
       <a href="#experience">experience</a>
       <a href="#projects">projects</a>
@@ -27,12 +27,12 @@
 
   <section class="hero">
     <div class="hero-eyebrow">whoami</div>
-    <h1>Kris (Qi) Zhou</h1>
-    <p class="role">Software Engineer · M.S. in Information Management (Specialization in Data Science &amp; AI) @ University of Washington</p>
+    <h1>Qi Zhou</h1>
+    <p class="role">M.S. in Information Management (Specialization in Data Science &amp; AI) @ University of Washington</p>
     <div class="hero-links">
       <a href="https://github.com/kriszhou7" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:krischow@uw.edu">Email</a>
-      <a href="assets/resume.pdf?v=20261117-1" id="resume-link" target="_blank" rel="noopener">Resume</a>
+      <a href="mailto:gracechoww7@gmail.com">Email</a>
+      <a href="assets/resume.pdf?v=20261203-1" id="resume-link" target="_blank" rel="noopener">Resume</a>
     </div>
   </section>
 
@@ -47,9 +47,9 @@
 
   <section class="block" id="experience">
     <h2 class="section-title"><span class="num">02.</span> Experience</h2>
-<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, Taobao &amp; Tmall Group – Consumer Logistics Technology</span> · <a class="timeline-org" href="https://www.alibabagroup.com/en-US" target="_blank" rel="noopener noreferrer">Alibaba Group</a></div><div class="timeline-period">Jun. 2026 – Sep. 2026</div></div><div class="timeline-loc">Hangzhou, China</div><ul><li>Extended 12 Java/Spring Boot REST endpoints for delivery estimates, shipping eligibility, and exception diagnostics, integrating 3 fulfillment services with request timeouts and error handling to support ~60K requests/day.</li><li>Optimized delivery-history queries through MySQL query restructuring, composite indexing, and keyset pagination, reducing P95 latency by 44% (420 → 235 ms).</li><li>Implemented Redis cache-aside with targeted invalidation for delivery coverage and configuration data, reducing repeated database reads by 65% and refreshing cached entries on configuration updates.</li><li>Built an asynchronous export workflow with paginated reads, persistent job states, and idempotent retries for 200K+ row exports, reducing export-job timeout rates from 7.2% to 0.8%.</li></ul></div>
-<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, JD Retail – Open Platform Engineering</span> · <a class="timeline-org" href="https://corporate.jd.com/" target="_blank" rel="noopener noreferrer">JD.com</a></div><div class="timeline-period">Jan. 2025 – Jun. 2025</div></div><div class="timeline-loc">Beijing, China</div><ul><li>Built a configuration-driven Java/Spring Boot API adapter supporting 40 merchant API operations across 16 REST endpoints, integrating authentication and request signing while handling ~500K calls/week through the JOS gateway.</li><li>Developed a versioned MySQL-backed API contract registry for request schemas, field mappings, and validation rules, enabling configuration-based API onboarding and reducing invalid gateway calls by 22%.</li><li>Standardized 12 downstream error categories into consistent API responses and added correlation IDs to structured logs, reducing uncategorized errors from 18% to 6% of failed requests.</li></ul></div>
-<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, Software Development Center – Market Data Services</span> · <a class="timeline-org" href="https://www.gtht.com/" target="_blank" rel="noopener noreferrer">Guotai Haitong Securities</a></div><div class="timeline-period">Jan. 2024 – May 2024</div></div><div class="timeline-loc">Beijing, China</div><ul><li>Built an asynchronous market-data ingestion pipeline using Python asyncio and HTTPX, with bounded concurrency and batched writes to process ~500K equity quote snapshots/trading day.</li><li>Implemented replay-safe ingestion with PostgreSQL unique constraints, idempotent upserts, and checkpoint-based recovery to prevent duplicate records during retries and interrupted runs.</li><li>Developed trading-session-aware monitoring with quote freshness thresholds, missing-symbol detection, and feed-health metrics, reducing false stale-data alerts by 38%.</li></ul></div>
+<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, Taobao &amp; Tmall Group</span> · <a class="timeline-org" href="https://www.alibabagroup.com/en-US" target="_blank" rel="noopener noreferrer">Alibaba Group</a></div><div class="timeline-period">Jun. 2026 – Sep. 2026</div></div><div class="timeline-loc">Hangzhou, China</div><ul><li>Extended 12 Java/Spring Boot REST endpoints for delivery estimates, shipping eligibility, and exception diagnostics, orchestrating 3 fulfillment services with bounded timeouts and explicit failure handling to serve ~60K requests/day.</li><li>Optimized 30-day delivery-history queries through MySQL query restructuring, composite indexing, and keyset pagination, reducing P95 latency by 44% (420 → 235 ms).</li><li>Implemented Redis cache-aside with targeted invalidation for delivery coverage and configuration data, reducing repeated database reads by 65% while keeping cached rules synchronized with updates.</li><li>Built a background export workflow with paginated reads, persistent job states, and idempotent retries for 200K+ row exports, reducing export-job timeout rate from 7.2% to 0.8%.</li></ul></div>
+<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, JD Retail</span> · <a class="timeline-org" href="https://corporate.jd.com/" target="_blank" rel="noopener noreferrer">JD.com</a></div><div class="timeline-period">Jan. 2025 – Jun. 2025</div></div><div class="timeline-loc">Beijing, China</div><ul><li>Built a configuration-driven Java/Spring Boot API adapter spanning 16 endpoints and 40 merchant API operations, transforming requests and routing ~500K integration calls/week through the Jingdong Open Service (JOS) gateway.</li><li>Developed a versioned MySQL-backed API contract registry with request schemas, field mappings, and validation constraints, enabling configuration-based API onboarding and reducing invalid gateway calls by 22%.</li><li>Extended OAuth 2.0 token-refresh and request-signing support for merchant-authorized integrations, adding rate-limit-aware retries and reducing authentication-related failures by 31%.</li><li>Standardized 12 downstream error categories into consistent API responses and propagated correlation IDs through structured logs, reducing uncategorized errors from 18% to 6% of failed requests.</li></ul></div>
+<div class="timeline-item"><div class="timeline-header"><div><span class="timeline-role">Software Engineer Intern, Software Development Center</span> · <a class="timeline-org" href="https://www.gtht.com/" target="_blank" rel="noopener noreferrer">Guotai Haitong Securities</a></div><div class="timeline-period">Jan. 2024 – May 2024</div></div><div class="timeline-loc">Beijing, China</div><ul><li>Built an asynchronous market-data ingestion pipeline using Python asyncio and HTTPX with bounded concurrency and batched writes, processing ~500K equity quote snapshots/trading day.</li><li>Implemented replay-safe ingestion using PostgreSQL unique constraints, idempotent upserts, and checkpoint-based recovery to prevent duplicate records during retries and interrupted collection runs.</li><li>Built trading-session-aware data-quality monitoring with quote freshness thresholds, missing-symbol detection, and feed-health metrics, reducing false stale-data alerts by 38%.</li></ul></div>
 
   </section>
 
@@ -72,7 +72,7 @@
   <section class="block" id="contact">
     <h2 class="section-title"><span class="num">05.</span> Contact</h2>
     <p class="bio">
-      Reach me at <a href="mailto:krischow@uw.edu">krischow@uw.edu</a> or call <a href="tel:+12064825020">(+1) 206-482-5020</a>. Find me on
+      Reach me at <a href="mailto:gracechoww7@gmail.com">gracechoww7@gmail.com</a> or call <a href="tel:+12066653824">+1 (206) 665-3824</a>. Find me on
       <a href="https://github.com/kriszhou7" target="_blank" rel="noopener">GitHub @kriszhou7</a>.
     </p>
   </section>
@@ -80,9 +80,9 @@
 </main>
 
 <footer>
-  <div>© <span id="year"></span> Kris Zhou · built with HTML/CSS/JS · deployed on GitHub Pages</div>
+  <div>© <span id="year"></span> Qi Zhou · built with HTML/CSS/JS · deployed on GitHub Pages</div>
 </footer>
 
-<script src="script.js?v=20261117-1"></script>
+<script src="script.js?v=20261203-1"></script>
 </body>
 </html>
